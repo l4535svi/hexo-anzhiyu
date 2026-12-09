@@ -1,10 +1,21 @@
-/* 天气挂件：主题默认在窗口宽度小于 1400px 时隐藏天气挂件。
-   把显示阈值降到 1200px，1366px 等常见笔记本宽度也能看到；
-   小于 1200px（手机、窄窗口）仍隐藏，避免遮住导航栏标题。 */
-@media screen and (min-width: 1200px) and (max-width: 1400px) {
-  body #he-plugin-simple {
-    display: block !important;
-    left: 262px !important;
+/* 导航栏天气：Open-Meteo 自写显示（取代坏掉的和风挂件）。
+   只在 1200px 以上窗口显示，窄屏隐藏，避免挤占导航栏。 */
+#nav-weather {
+  display: none;
+  margin-left: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: var(--anzhiyu-card-bg);
+  color: var(--font-color);
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  line-height: 1.6;
+}
+@media screen and (min-width: 1200px) {
+  #nav-weather {
+    display: flex;
+    align-items: center;
   }
 }
 
