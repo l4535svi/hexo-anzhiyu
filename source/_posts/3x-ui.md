@@ -1,5 +1,6 @@
 ---
 title: 3x-ui
+cover: /img/covers/3x-ui.jpg
 date: 2026-12-09
 updated: 2026-12-09
 description: 3x-ui搭建mcp
