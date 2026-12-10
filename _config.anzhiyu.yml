@@ -1231,7 +1231,7 @@ inject:
   head:
     # 自定义css
     - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
-    - <script async src="https://gname4535.eu.cc/script.js" data-website-id="d4c0c59d-803c-4935-8aa8-2ee5ad13239e"></script>
+    - <script defer src="https://gname4535.eu.cc/script.js" data-website-id="8e7dce15-248a-464f-bb36-3e8a1aed4ec3"></script>
 
   bottom:
     # 自定义js
