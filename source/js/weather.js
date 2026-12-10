@@ -1,9 +1,9 @@
-/* 导航栏天气：Open-Meteo 免费接口，无需 key。城市：东京。
+/* 导航栏天气：Open-Meteo 免费接口，无需 key。城市：郑州。
    取代原来坏掉的和风天气挂件（widget.qweather.net 无法访问）。 */
 (function () {
-  var CITY = '东京';
-  var LAT = 35.68, LON = 139.69, TZ = 'Asia/Tokyo';
-  var CACHE_KEY = 'nav-weather-cache';
+  var CITY = '郑州';
+  var LAT = 34.75, LON = 113.62, TZ = 'Asia/Shanghai';
+  var CACHE_KEY = 'nav-weather-cache-zz';
   var CACHE_MS = 30 * 60 * 1000;
 
   var WMO = {
