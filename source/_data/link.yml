@@ -4,7 +4,7 @@
   link_list:
     - name: 安知鱼
       link: https://blog.anheyu.com/
-      avatar: https://blog.anheyu.com/img/avatar.jpg
+      avatar: https://blog.anheyu.com/static/img/avatar.jpg
       descr: 安知鱼主题作者的博客
     - name: Firefly
       link: https://welcome4535.de5.net/
